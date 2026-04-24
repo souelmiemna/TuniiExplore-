@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tunii Explore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="hero">
+        <section class="hero__content">
+            <h1>Explore Tunisia Right Now</h1>
+            <p class="hero__text">
+                If you are searching for your dream destination , Congratulations you are in the right place !
+            </p>
+
+            <div class="hero__actions">
+                <button id="discoverBtn" class="btn btn--primary">Discover</button>
+                <button id="themeBtn" class="btn btn--ghost">Change the theme</button>
+            </div>
+
+            <p id="message" class="message">Start Now</p>
+        </section>
+
+        <section class="hero__visual">
+            <div class="card">
+                <img src="images/tunii.jpg" alt="Paysage tunisien">
+            </div>
+        </section>
+    </main>
+
+    <section id="gallerySection" class="gallery gallery--hidden">
+        <div class="gallery__intro">
+            <p class="eyebrow">Discover</p>
+            <h2>Hidden Places in Tunisia </h2>
+            <p class="gallery__text">
+                Click to start your journey.
+            </p>
+        </div>
+
+        <div id="galleryGrid" class="gallery__grid"></div>
+    </section>
+
+    <section id="regionSection" class="region region--hidden">
+        <div class="region__intro">
+            <p class="eyebrow">Region en focus</p>
+            <h2 id="regionTitle">Choisis une destination</h2>
+            <p id="regionDescription" class="region__text">
+                
+            </p>
+        </div>
+
+        <div class="budget-card">
+            <div class="budget-card__intro">
+                <p class="eyebrow">Budget sejour</p>
+                <h3>Estime ton budget</h3>
+                <p class="budget-card__text">
+                    Entre le nombre de jours ou choisis une periode, puis convertis le montant dans la monnaie que tu veux.
+                </p>
+            </div>
+
+            <form id="budgetForm" class="budget-form">
+                <label class="budget-field">
+                    <span>Nombre de jours</span>
+                    <input id="stayDays" type="number" min="1" placeholder="Ex: 5">
+                </label>
+
+                <label class="budget-field">
+                    <span>Date d'arrivee</span>
+                    <input id="startDate" type="date">
+                </label>
+
+                <label class="budget-field">
+                    <span>Date de depart</span>
+                    <input id="endDate" type="date">
+                </label>
+
+                <label class="budget-field">
+                    <span>Devise</span>
+                    <select id="currencySelect">
+                        <option value="TND">Dinar tunisien (TND)</option>
+                        <option value="EUR">Euro (EUR)</option>
+                        <option value="USD">Dollar americain (USD)</option>
+                        <option value="GBP">Livre sterling (GBP)</option>
+                    </select>
+                </label>
+
+                <button type="submit" class="btn btn--primary">Calculer mon budget</button>
+            </form>
+
+            <div id="budgetResult" class="budget-result" aria-live="polite">
+                Selectionne une region pour commencer ton estimation.
+            </div>
+        </div>
+
+        <div class="stay-card">
+            <div class="stay-card__intro">
+                <p class="eyebrow">Ou dormir</p>
+                <h3>Hotels et Airbnb proches</h3>
+                <p class="stay-card__text">
+                    Voici quelques hebergements proches du centre de la region que tu consultes.
+                </p>
+            </div>
+
+            <div id="stayList" class="stay-list" aria-live="polite">
+                <p class="stay-list__empty">Selectionne une region pour voir les hebergements proches.</p>
+            </div>
+        </div>
+
+        <div id="regionGallery" class="region__gallery"></div>
+
+        <div class="region__video">
+            <iframe
+                id="regionVideo"
+                title="Video de la region"
+                src=""
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+            ></iframe>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
