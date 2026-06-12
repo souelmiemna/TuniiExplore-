@@ -88,10 +88,10 @@ const places = [
     {
         title: "Bizerte",
         description: "Tunisia’s northern gem, known for its scenic port, charming old town, and beautiful Mediterranean coastline perfect for sightseeing and seaside adventures..",
-        image: "https://feimatravel.com/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-18-at-17.41.12-e1706260942824.jpeg",
+        image: "https://www.impressivetunisia.com/wp-content/uploads/2022/12/Vieux-port-de-bizerte-panoramique-1.jpg",
         gallery: [
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ94TYnlnSzpVpihCmSif-WLcHdBtFDg365rw&s",
-            "https://i.pinimg.com/236x/5e/aa/a9/5eaaa91b45c4939176edb4bd60ef04f4.jpg",
+            "https://www.revigorate.com/images/The-Spanish-Fort-bizerte.jpg",
+            "https://content.r9cdn.net/rimg/dimg/65/31/da3b80aa-city-56544-1710b15a8ea.jpg?crop=true&width=1020&height=498",
             "https://carthagemagazine.com/wp-content/uploads/2025/12/Bizerte.jpg"
         ],
         video: "https://www.youtube.com/embed/FQf2JMdV0dQ",
